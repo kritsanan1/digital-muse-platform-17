@@ -77,7 +77,7 @@ export class ReplicateService {
   ];
 
   constructor(apiKey?: string) {
-    this.apiKey = apiKey || null;
+    this.apiKey = apiKey || import.meta.env.VITE_REPLICATE_API_TOKEN || null;
     this.startQueueProcessor();
   }
 
